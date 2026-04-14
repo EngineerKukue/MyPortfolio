@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<style>
+:root {
+  --primary: #4f46e5;
+  --secondary: #06b6d4;
+  --bg-light: #f8fafc;
+  --text-light: #1e293b;
+}
+
+body {
+  background: var(--bg-light);
+  color: var(--text-light);
+  transition: all 0.4s ease;
+}
+
+.dark-mode {
+  background: #0c1a3b;
+  color: rgb(42, 132, 228);
+}
+
+.navbar {
+  background: linear-gradient(90deg, var(--primary), var(--secondary));
+}
+
+.section {
+  padding: 80px 0;
+}
+
+.hero {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.btn-custom {
+  background: var(--primary);
+  color: white;
+  border-radius: 30px;
+  padding: 10px 25px;
+}
+
+.btn-custom:hover {
+  background: var(--secondary);
+}
+
+.skill-bar {
+  background: #e5e7eb;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 15px;
+}
+
+.skill-fill {
+  height: 12px;
+  background: linear-gradient(90deg, var(--primary), var(--secondary));
+}
+
+.card {
+  border: none;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.counter {
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+footer {
+  background: #081a6a;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+<div class="container">
+<a class="navbar-brand" href="#home">My Portfolio</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+<li class="nav-item"><a class="nav-link" href="#certifications">Certifications</a></li>
+<li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+</ul>
+
+<button class="btn btn-light ms-3" onclick="toggleTheme()">Theme</button>
+</div>
+</div>
+</nav>
+
+<!-- Home -->
+<section id="home" class="hero">
+<div>
+<h1 class="display-3 fw-bold">Bethel Kudzai Jengwa</h1>
+<p class="lead">An aspiring software developer with a passion for building modern, user-friendly web applications.<br> Welcome to my portfolio, where I showcase my work and growth in tech.</p>
+<p class="lead">Creative Developer | Problem Solver</p>
+<a href="#projects" class="btn btn-custom">View Work</a>
+</div>
+<div>
+  <img src="selfie.png" width="150" height="270">
+</div>
+</section>
+
+<!-- About -->
+<section id="about" class="section">
+<div class="container text-center">
+<h2>About Me</h2>
+<p>An aspiring software developer with a strong interest in web development. I enjoy creating responsive and user-friendly web applications using technologies like HTML, CSS, JavaScript and Python.<br> I’m passionate about learning, improving my skills and building solutions that solve real-world problems.</p>
+<div class="row mt-5">
+<!-- Skills -->
+<section id="skills" class="section bg-light">
+<div class="row mt-5">
+
+<!-- Programming Languages -->
+<div class="col-md-6 mb-4">
+<div class="card p-4">
+<h4>Programming Languages</h4>
+<ul class="list-unstyled mt-3">
+<li>✔ HTML</li>
+<li>✔ CSS</li>
+<li>✔ JavaScript</li>
+<li>✔ Python</li>
+</ul>
+</div>
+</div>
+
+<!-- Frameworks -->
+<div class="col-md-6 mb-4">
+<div class="card p-4">
+<h4>Frameworks / Libraries</h4>
+<ul class="list-unstyled mt-3">
+<li>✔ Bootstrap</li>
+<li>✔ Django</li>
+<li>✔ React (basic)</li>
+</ul>
+</div>
+</div>
+
+<!-- Tools -->
+<div class="col-md-6 mb-4">
+<div class="card p-4">
+<h4>Tools / Platforms</h4>
+<ul class="list-unstyled mt-3">
+<li>✔ VS Code</li>
+<li>✔ Pycharm</li>
+<li>✔ Git & GitHub</li>
+</ul>
+</div>
+</div>
+
+<!-- Databases -->
+<div class="col-md-6 mb-4">
+<div class="card p-4">
+<h4>Databases</h4>
+<ul class="list-unstyled mt-3">
+<li>✔ SQLite</li>
+<li>✔ MySQL</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Projects -->
+<section id="certifications" class="section">
+<div class="container">
+<h2 class="text-center">Certifications</h2>
+
+<div class="row mt-3">
+<div class="col-md-4">
+<div class="card p-4">
+<img src="kukue.png" width="280" height="200">
+<p>Advanced Diploma in Database Systems</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card p-5">
+<h5>Portfolio Website</h5>
+<p>Modern responsive personal site.</p>
+<a href="#" class="btn btn-custom">Live Demo</a>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card p-4">
+<img src="edx.png" width="280" height="200">
+<p>CS50's Web Programming with Python and JavaScript</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="contact" class="section bg-light">
+<section id="contact" class="section bg-light">
+<div class="container">
+<h2 class="text-center">Contact</h2>
+
+<form id="contactForm" class="mt-4">
+<input type="text" id="name" class="form-control mb-3" placeholder="Name" required>
+<input type="email" id="email" class="form-control mb-3" placeholder="Email" required>
+<textarea id="message" class="form-control mb-3" placeholder="Message" required></textarea>
+<button type="submit" class="btn btn-primary d-block mx-auto">Send Message</button>
+</form>
+
+<div class="text-center mt-4">
+<i class="fab fa-github fa-2x mx-2"></i>
+<i class="fab fa-linkedin fa-2x mx-2"></i>
+<i class="fab fa-twitter fa-2x mx-2"></i>
+</div>
+</div>
+</section>
+
+<!-- EmailJS -->
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script>
+(function(){
+emailjs.init("eii1zPfNf1iIiZBOZ"); // replace with your EmailJS public key
+})();
+
+const form = document.getElementById("contactForm");
+form.addEventListener("submit", function(e){
+e.preventDefault();
+
+emailjs.send("service_loa2umk","template_2m09ask",{
+from_name: document.getElementById("name").value,
+from_email: document.getElementById("email").value,
+message: document.getElementById("message").value
+})
+.then(function(){
+alert("Message sent successfully to your email!");
+form.reset();
+}, function(error){
+alert("Failed to send message. Check setup.");
+console.log(error);
+});
+});
+</script>
+
+<footer>
+<p>© 2026 Engineer Kukue</p>
+</footer>
+
+<script>
+// Counters
+const counters = document.querySelectorAll('.counter');
+counters.forEach(c => {
+let update = () => {
+let target = +c.getAttribute('data-target');
+let count = +c.innerText;
+let inc = target / 100;
+if(count < target){
+c.innerText = Math.ceil(count + inc);
+setTimeout(update,20);
+}else{c.innerText = target}
+};
+update();
+});
+
+// Theme toggle
+function toggleTheme(){
+document.body.classList.toggle('dark-mode');
+localStorage.setItem('theme', document.body.classList.contains('dark-mode'));
+}
+
+if(localStorage.getItem('theme') === 'true'){
+document.body.classList.add('dark-mode');
+}
+
+// Form validation
+function validateForm(){
+let name = document.getElementById('name').value;
+let email = document.getElementById('email').value;
+let message = document.getElementById('message').value;
+
+if(!name || !email || !message){
+alert('Fill all fields');
+return false;
+}
+
+alert('Message sent successfully!');
+return true;
+}
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+
